@@ -25,7 +25,7 @@ Database Schema
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
 | `title`              | string    | not null                       |
-| `artist_id`          | integer   | not null, indexed, foreign key |
+| `artist_id`          | bigint    | not null, indexed, foreign key |
 | `duration`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -81,3 +81,16 @@ Database Schema
 + index on `playlist_id, song_id, unique: true`
 + `belongs_to :playlist`
 + `belongs_to :song`
+
+## `followed_artists`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          | 
+| `user_id`         | bigint    | not null, indexed, foreign key | 
+| `artist_id`       | bigint    | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `user_id, artist_id, unique: true`
++ `belongs_to :user`
++ `belongs_to :artist`
