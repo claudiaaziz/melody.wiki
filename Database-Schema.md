@@ -30,4 +30,15 @@ Database Schema
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ `artist_id` references `artists`
 + `has_one :artist`
+
+## `artists`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `name`            | string    | not null, indexed              |           
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `name`
