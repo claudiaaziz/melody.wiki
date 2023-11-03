@@ -7,13 +7,13 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
 ### 2. New account creation, login, and guest/ demo login (11/09, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't like songs, follow artists, create, edit & delete personal playlists without being logged in
+  + Users can't use certain features without logging in (listen to songs, like songs, follow artists, create, edit & delete personal playlists without being logged in)
 
 ### 3. Setup Music (11/11, 3 days)
   + Users can play songs via a play button
-  + Users are able to jump to different parts of the song via a slider
+  + Users are able to adjust the volume via a slider
   + Users can pause, restart song/ rewind to previous song, fast-forward to next track in album/ playlist
-  + Users are able to adjust the volume
+  + Users are able to jump to different parts of the song via a slider
 
 ### 4. Follow Artists/ Like Songs (11/13, 2 days)
   + Logged in users can like songs
@@ -29,4 +29,10 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Songs liked will be added to the users liked songs playlist
 
 ### 7. Production README (11/25, 0.5 days)
+
+BONUS
++ repeat song button
++ shuffle button
++ time next to slider that indicates the song length/ how much time has been played.
+
 
