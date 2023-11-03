@@ -68,3 +68,16 @@ Database Schema
 + index on `user_id, song_id, unique: true`
 + `belongs_to :user`
 + `belongs_to :song`
+
+## `playlist_songs`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          | 
+| `playlist_id`         | bigint    | not null, indexed, foreign key | 
+| `song_id`         | bigint    | not null, indexed, foreign key |               
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `playlist_id, song_id, unique: true`
++ `belongs_to :playlist`
++ `belongs_to :song`
