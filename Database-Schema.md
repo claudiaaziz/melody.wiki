@@ -42,3 +42,16 @@ Database Schema
 | `updated_at`      | datetime  | not null                       |
 
 + index on `name`
+
+## `playlists`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `title`           | string    | not null                       |   
+| `creator_id`      | integer   | not null, indexed, foreign key |        
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `creator_id` references `users`
++ `belongs_to :creator`
++ `has_many :playlist_songs`
