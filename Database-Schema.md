@@ -19,3 +19,15 @@ Database Schema
 + `has_many :liked_songs`
 + `has_many :followed_artists`
 + `has_many :playlists`
+
+## `songs`
+| **column name**       | **data type** | **details**                   |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | bigint    | not null, primary key          |
+| `title`              | string    | not null                       |
+| `artist_id`          | integer   | not null, indexed, foreign key |
+| `duration`           | integer   | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `has_one :artist`
