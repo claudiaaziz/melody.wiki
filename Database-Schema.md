@@ -59,12 +59,12 @@ Database Schema
 ## `liked_songs`
 | **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null                       |   
-| `user_id`         | bigint    | not null, indexed, foreign key |        
+| `id`              | bigint    | not null, primary key          | 
+| `user_id`         | bigint    | not null, indexed, foreign key | 
+| `song_id`         | bigint    | not null, indexed, foreign key |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `user_id`
++ index on `user_id, song_id, unique: true`
 + `belongs_to :user`
-+ `has_many :playlist_songs`
++ `belongs_to :song`
