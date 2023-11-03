@@ -47,11 +47,11 @@ Database Schema
 | **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `title`           | string    | not null                       |   
-| `creator_id`      | integer   | not null, indexed, foreign key |        
+| `name`            | string    | not null                       |   
+| `user_id`         | bigint    | not null, indexed, foreign key |        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `creator_id` references `users`
-+ `belongs_to :creator`
++ index on `user_id`
++ `belongs_to :user`
 + `has_many :playlist_songs`
