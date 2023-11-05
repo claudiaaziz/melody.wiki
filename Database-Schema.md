@@ -28,12 +28,27 @@ Database Schema
 | `title`              | string    | not null                       |
 | `artist_id`          | bigint    | not null, indexed, foreign key |
 | `duration`           | integer   | not null                       |
+| `song_cover_img`     | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `artist_id` references `artists`
 + `belongs_to :playlist`
 + `has_one :artist`
+
+## `albums`
+| **column name**       | **data type** | **details**                   |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | bigint    | not null, primary key          |
+| `title`              | string    | not null                       |
+| `artist_id`          | bigint    | not null, indexed, foreign key |
+| `year`               | integer   | not null                       |
+| `album_cover_img`    | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `belongs_to :artist`
++ `has_many :songs`
 
 ## `artists`
 | **column name**       | **data type** | **details**                   |
