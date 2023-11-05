@@ -21,20 +21,17 @@ Database Schema
 + `has_many :followed_artists`
 + `has_many :playlists`
 
-## `songs`
+## `artists`
 | **column name**       | **data type** | **details**                   |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | bigint    | not null, primary key          |
-| `title`              | string    | not null                       |
-| `artist_id`          | bigint    | not null, indexed, foreign key |
-| `duration`           | integer   | not null                       |
-| `song_cover_img`     | string    | not null                       |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `name`            | string    | not null, indexed              |           
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-+ `artist_id` references `artists`
-+ `belongs_to :playlist`
-+ `has_one :artist`
++ index on `name`
++ `has_many :songs`
++ `has_many :albums`
 
 ## `albums`
 | **column name**       | **data type** | **details**                   |
@@ -50,15 +47,20 @@ Database Schema
 + `belongs_to :artist`
 + `has_many :songs`
 
-## `artists`
+## `songs`
 | **column name**       | **data type** | **details**                   |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null, indexed              |           
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | bigint    | not null, primary key          |
+| `title`              | string    | not null                       |
+| `artist_id`          | bigint    | not null, indexed, foreign key |
+| `duration`           | integer   | not null                       |
+| `song_cover_img`     | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
-+ index on `name`
++ `artist_id` references `artists`
++ `belongs_to :album`
++ `has_one :artist`
 
 ## `playlists`
 | **column name**       | **data type** | **details**                   |
