@@ -26,13 +26,11 @@
         id: 1,
         title: 'Moon',
         artistId: 3,
-        duration: 180
       },
       2: {
         id: 2,
         title: 'Luna',
         artistId: 2,
-        duration: 240
       },
     },
     artists: {
