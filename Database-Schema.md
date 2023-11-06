@@ -39,7 +39,7 @@ Database Schema
 | `id`                 | bigint    | not null, primary key          |
 | `title`              | string    | not null                       |
 | `artist_id`          | bigint    | not null, indexed, foreign key |
-| `year`               | integer   | not null                       |
+| `release_year`       | integer   | not null                       |
 | `album_cover_url`    | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
