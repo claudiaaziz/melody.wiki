@@ -44,6 +44,7 @@ Database Schema
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ index on `title`
 + `belongs_to :artist`
 + `has_many :songs`
 
@@ -85,7 +86,7 @@ Database Schema
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `user_id, song_id, unique: true`
++ index on `[user_id, song_id], unique: true`
 + `belongs_to :user`
 + `belongs_to :song`
 
@@ -98,7 +99,7 @@ Database Schema
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `user_id, artist_id, unique: true`
++ index on `[user_id, artist_id], unique: true`
 + `belongs_to :user`
 + `belongs_to :artist`
 
@@ -112,6 +113,6 @@ join table
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `playlist_id, song_id, unique: true`
++ index on `[playlist_id, song_id], unique: true`
 + `belongs_to :playlist`
 + `belongs_to :song`
