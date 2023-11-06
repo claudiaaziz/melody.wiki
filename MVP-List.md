@@ -14,6 +14,10 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Users are able to adjust the volume via a slider
   + Users can pause, restart song/ rewind to previous song, fast-forward to next track in album/ playlist
   + Users are able to jump to different parts of the song via a slider
+  + Duration UI that indicates the song length/ how much time has been played.
+  + Repeat song button
+  + Shuffle button
+
 
 ### 4. Follow Artists/ Like Songs (11/13, 2 days)
   + Logged in users can like songs
@@ -21,7 +25,7 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Logged in users can follow/ unfollow artists
 
 ### 5. Search (11/19, 2 days)
-  + Users are able to search for songs/ artists
+  + Users are able to search for songs/ artists/ albums
 
 ### 6. Playlists (CRUD) (11/21, 3 days)
   + Logged-in users can create, update & delete personal playlists
@@ -29,10 +33,3 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Songs liked will be added to the users liked songs playlist
 
 ### 7. Production README (11/24, 0.5 days)
-
-BONUS
-+ repeat song button
-+ shuffle button
-+ time next to slider that indicates the song length/ how much time has been played.
-
-
