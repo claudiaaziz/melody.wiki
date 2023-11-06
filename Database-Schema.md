@@ -54,7 +54,6 @@ Database Schema
 | `title`              | string    | not null                       |
 | `artist_id`          | bigint    | not null, indexed, foreign key |
 | `album_id`           | bigint    | not null, indexed, foreign key |
-| `duration`           | integer   | not null                       |
 | `song_cover_url`     | string    | not null                       |
 | `song_url`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
