@@ -14,9 +14,7 @@ Database Schema
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
++ index on `username, email, session_token, unique: true`
 + `has_many :liked_songs`
 + `has_many :followed_artists`
 + `has_many :playlists`
