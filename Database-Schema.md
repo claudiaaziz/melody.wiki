@@ -40,7 +40,7 @@ Database Schema
 | `title`              | string    | not null                       |
 | `artist_id`          | bigint    | not null, indexed, foreign key |
 | `year`               | integer   | not null                       |
-| `album_cover_img`    | string    | not null                       |
+| `album_cover_url`    | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -54,7 +54,8 @@ Database Schema
 | `title`              | string    | not null                       |
 | `artist_id`          | bigint    | not null, indexed, foreign key |
 | `duration`           | integer   | not null                       |
-| `song_cover_img`     | string    | not null                       |
+| `song_cover_url`     | string    | not null                       |
+| `song_url`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
