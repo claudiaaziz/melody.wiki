@@ -61,8 +61,8 @@ Database Schema
 | `updated_at`         | datetime  | not null                       |
 
 + `artist_id` references `artists`
++ `belongs_to :artist`
 + `belongs_to :album`
-+ `has_one :artist`
 
 ## `playlists`
 | **column name**       | **data type** | **details**                   |
