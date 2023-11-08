@@ -23,7 +23,7 @@
 + `GET /api/albums/:id` - retrieve a specific album by ID
 
 ### `playlists`
-+ `GET /api/playlists` - retrieve all playlists
++ `GET /api/playlists` - retrieve all of a specific users playlists
 + `GET /api/playlists/:id` - retrieve a specific playlist by ID
 + `POST /api/playlists` - create a new playlist
 + `PATCH /api/playlists/:id` - update a playlist by ID
