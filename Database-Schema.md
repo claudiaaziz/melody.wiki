@@ -31,8 +31,8 @@ Database Schema
 | `updated_at`      | datetime  | not null                       |
 
 + index on `name`
-+ `has_many :songs`
 + `has_many :albums`
++ `has_many :songs through :albums`
 
 ## `albums`
 | **column name**       | **data type** | **details**                   |
