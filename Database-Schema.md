@@ -1,5 +1,3 @@
-Database Schema
-
 # Postgres Database Schema
 
 ## `users`
