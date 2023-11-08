@@ -5,8 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |   
-| `demo_user`       | boolean   | not null, indexed, unique |               
+| `email`           | string    | not null, indexed, unique |               
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -15,9 +14,9 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many :liked_songs`
 + `has_many :followed_artists`
 + `has_many :playlists`
++ `has_many :liked_songs`
 + `has_one :liked_songs_playlist`
 
 ## `artists`
@@ -65,13 +64,14 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `name`            | string    | not null                       |   
-| `user_id`         | bigint    | not null, indexed, foreign key |        
+| `user_id`         | bigint    | not null, indexed, foreign key |     
+| `song_id`         | bigint    | not null, indexed, foreign key |        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `user_id`
 + `belongs_to :user`
-+ `has_many :playlist_songs`
++ `has_many :songs`
 
 ## `liked_song`
 | **column name**       | **data type** | **details**                   |
