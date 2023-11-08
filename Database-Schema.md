@@ -53,16 +53,13 @@ Database Schema
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
 | `title`              | string    | not null                       |
-| `artist_id`          | bigint    | not null, indexed, foreign key |
 | `album_id`           | bigint    | not null, indexed, foreign key |
-| `song_cover_url`     | string    | not null                       |
 | `song_url`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `artist_id` references `artists`
-+ `belongs_to :artist`
 + `belongs_to :album`
++ `has_one :artist through :album`
 
 ## `playlists`
 | **column name**       | **data type** | **details**                   |
