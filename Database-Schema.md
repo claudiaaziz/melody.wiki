@@ -20,6 +20,7 @@ Database Schema
 + `has_many :liked_songs`
 + `has_many :followed_artists`
 + `has_many :playlists`
++ `has_one :liked_songs_playlist`
 
 ## `artists`
 | **column name**       | **data type** | **details**                   |
