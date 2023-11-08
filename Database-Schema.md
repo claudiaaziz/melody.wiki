@@ -77,7 +77,7 @@ Database Schema
 + `belongs_to :user`
 + `has_many :playlist_songs`
 
-## `liked_songs`
+## `liked_song`
 | **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          | 
@@ -89,6 +89,19 @@ Database Schema
 + index on `[user_id, song_id], unique: true`
 + `belongs_to :user`
 + `belongs_to :song`
+
+## `liked_songs_playlist`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          | 
+| `user_id`         | bigint    | not null, indexed, foreign key | 
+| `liked_song_id`   | bigint    | not null, indexed, foreign key |
+| `playlist_id`     | bigint    | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `[user_id, liked_song_id], unique: true`
++ index on `[playlist_id, liked_song_id], unique: true`
 
 ## `followed_artists`
 | **column name**       | **data type** | **details**                   |
@@ -103,7 +116,6 @@ Database Schema
 + `belongs_to :user`
 + `belongs_to :artist`
 
-join table
 ## `playlist_songs`
 | **column name**       | **data type** | **details**                   |
 |:------------------|:---------:|:-------------------------------|
