@@ -57,7 +57,6 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `belongs_to :album`
-+ `belongs_to :playlist`
 + `has_one :artist through :album`
 
 ## `playlists`
@@ -73,6 +72,19 @@
 + index on `[user_id, song_id], unique: true`
 + `belongs_to :user`
 + `has_many :songs`
+
+## `playlist_songs`
+| **column name**       | **data type** | **details**                   |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          | 
+| `playlist_id`     | bigint    | not null, indexed, foreign key | 
+| `song_id`         | bigint    | not null, indexed, foreign key |               
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `[playlist_id, song_id], unique: true`
++ `belongs_to :playlist`
++ `belongs_to :song`
 
 ## `followed_artists`
 | **column name**       | **data type** | **details**                   |
