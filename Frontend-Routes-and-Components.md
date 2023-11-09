@@ -5,7 +5,6 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
 + `/users/:userId`
   + `ProfileComponent`
   + `PlaylistIndex`
