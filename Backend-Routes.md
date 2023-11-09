@@ -22,6 +22,10 @@
 + `GET /api/albums` - retrieve all albums
 + `GET /api/albums/:id` - retrieve a specific album by ID
 
+### `songs`
++ `GET /api/songs` - retrieve all songs
++ `GET /api/songs/:id` - retrieve a specific song by ID
+
 ### `playlists`
 + `GET /api/playlists` - retrieve all of a specific users playlists
 + `GET /api/playlists/:id` - retrieve a specific playlist by ID
