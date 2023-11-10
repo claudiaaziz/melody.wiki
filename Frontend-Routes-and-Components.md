@@ -15,3 +15,5 @@
   + `PlaylistShow`
 + `/playlists/:playlistId/edit`
   + `PlaylistEdit`
++ `/search`
+  + `SearchPage`
