@@ -14,10 +14,10 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many :followed_artists`
 + `has_many :playlists`
 + `has_many :liked_songs`
 + `has_one :liked_songs_playlist`
++ `has_many :followed_artists`
 
 ## `artists`
 | **column name**       | **data type** | **details**                   |
