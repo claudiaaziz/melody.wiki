@@ -39,6 +39,8 @@
 + `POST /api/playlist_songs` - add a song to a playlist
 + `DELETE /api/playlist_songs/:id` - remove a song from a playlist by ID
 
+## BONUS
+
 ### `followed_artists`
 + `GET /api/followed_artists` - retrieve all followed artists
 + `GET /api/followed_artists/:id` - retrieve a specific followed artist by ID
