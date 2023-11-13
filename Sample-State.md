@@ -6,7 +6,6 @@
         id: 11,
         username: 'claudia',
         email: 'claudia@gmail.com',
-        demoUser: true,
         likedSongs: [1, 2, 3],
         followedArtists: [1, 2],
         playlists: [1, 2]
@@ -15,7 +14,6 @@
         id: 22,
         username: 'nico',
         email: 'nico@gmail.com',
-        demoUser: false,
         likedSongs: [11, 5, 3],
         followedArtists: [9, 6],
         playlists: [3, 2]
