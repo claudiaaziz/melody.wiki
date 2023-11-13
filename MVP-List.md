@@ -10,10 +10,8 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Users can't use certain features without logging in (listen to songs, like songs, follow artists, create, edit & delete personal playlists)
 
 ### 3. Albums (11/11, 2 days)
-  + Create Album, song & artist class
-  + Seed data 
-  + Album index page (landing page)
-  + Album show page 
++ The landing page features a collection of albums.
++ Users can click on an album to explore and play its songs.
 
 ### 4. Setup Music (11/13, 3 days)
   + Users can play songs via a play button
