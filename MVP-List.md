@@ -14,9 +14,9 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
 + Users can click on an album to explore and play its songs.
 
 ### 4. Setup Music (11/13, 3 days)
-  + Users can play songs via a play button
+Play, pause, restart song/ rewind to previous song, skip to next song in album/ playlist
+  + Users can play, pause, restart song/ rewind to previous song, skip to next song in album/ playlist
   + Users are able to adjust the volume via a slider
-  + Users can pause, restart song/ rewind to previous song, fast-forward to next track in album/ playlist
   + Users are able to jump to different parts of the song via a slider
   + Duration UI that indicates the song length/ how much time has been played.
   + Repeat song button
