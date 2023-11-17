@@ -22,12 +22,12 @@ Play, pause, restart song/ rewind to previous song, skip to next song in album/ 
   + Repeat song button
   + Shuffle button
 
-### 5. Search (11/16, 2 days)
-  + Users are able to search for songs, artists & albums
-
-### 6. Playlists (CRUD) (11/19, 3 days)
+### 7. Playlists (CRUD) (11/19, 3 days)
   + Logged-in users can create, update & delete personal playlists
   + Logged-in users can add/ remove songs from personal playlists
+
+### 6. Search (11/16, 2 days)
+  + Users are able to search for songs, artists & albums
 
 ### 7. Production README (11/24, 0.5 days)
 
