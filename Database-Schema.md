@@ -69,7 +69,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `[user_id, playlist_songs], unique: true`
++ index on `user_id, unique: true`
 + `belongs_to :user`
 + `has_many :playlist_songs`
 
@@ -82,7 +82,8 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `[playlist_id, song_id], unique: true`
++ index on `playlist_id`
++ index on `song_id`
 + `belongs_to :playlist`
 + `belongs_to :song`
 
