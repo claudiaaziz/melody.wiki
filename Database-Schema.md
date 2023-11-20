@@ -65,7 +65,6 @@
 | `id`              | bigint    | not null, primary key          |
 | `name`            | string    | not null                       |   
 | `user_id`         | bigint    | not null, indexed, foreign key |     
-| `playlist_songs_id` | bigint    | not null, indexed, foreign key |        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
