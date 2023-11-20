@@ -65,13 +65,13 @@
 | `id`              | bigint    | not null, primary key          |
 | `name`            | string    | not null                       |   
 | `user_id`         | bigint    | not null, indexed, foreign key |     
-| `song_id`         | bigint    | not null, indexed, foreign key |        
+| playlist_songs_id | bigint    | not null, indexed, foreign key |        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `[user_id, song_id], unique: true`
++ index on `[user_id, playlist_songs], unique: true`
 + `belongs_to :user`
-+ `has_many :songs`
++ `has_many :playlist_songs`
 
 ## `playlist_songs`
 | **column name**       | **data type** | **details**                   |
