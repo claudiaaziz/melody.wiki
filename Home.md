@@ -1,6 +1,6 @@
 Welcome to the melody wiki!
 
-[Melody Live](https://www.google.com)
+[Melody Live](https://melody-0euk.onrender.com/)
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
