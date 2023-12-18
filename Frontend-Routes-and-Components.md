@@ -5,6 +5,8 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
++ `/albums/:albumId`
+  + `AlbumShow`
 + `/playlists/:playlistId`
   + `PlaylistShow`
 + `/search`
