@@ -18,10 +18,6 @@
 + `GET /api/albums` - retrieve all albums (for search)
 + `GET /api/albums/:id` - retrieve a specific album by ID
 
-### `artists`
-+ `GET /api/artists` - retrieve all artists (for search)
-+ `GET /api/artists/:id` - retrieve a specific artist by ID
-
 ### `songs`
 + `GET /api/songs` - retrieve all songs
 + `GET /api/songs/:id` - retrieve a specific song by ID
@@ -40,6 +36,9 @@
 + `DELETE /api/playlist_songs/:id` - remove a song from a playlist by ID
 
 ## BONUS
+### `artists`
++ `GET /api/artists` - retrieve all artists (for search)
++ `GET /api/artists/:id` - retrieve a specific artist by ID
 
 ### `followed_artists`
 + `GET /api/followed_artists` - retrieve all followed artists
