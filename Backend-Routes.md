@@ -15,7 +15,7 @@
 + `DELETE /api/session` - log out
 
 ### `albums`
-+ `GET /api/albums` - retrieve all albums (for search)
++ `GET /api/albums` - retrieve all albums 
 + `GET /api/albums/:id` - retrieve a specific album by ID
 
 ### `songs`
@@ -23,7 +23,7 @@
 + `GET /api/songs/:id` - retrieve a specific song by ID
 
 ### `playlists`
-+ `GET /api/playlists` - retrieve all of a specific users playlists
++ `GET /api/playlists` - retrieve all playlists
 + `GET /api/playlists/:id` - retrieve a specific playlist by ID
 + `POST /api/playlists` - create a new playlist
 + `PATCH /api/playlists/:id` - update a playlist by ID
@@ -37,7 +37,7 @@
 
 ## BONUS
 ### `artists`
-+ `GET /api/artists` - retrieve all artists (for search)
++ `GET /api/artists` - retrieve all artists 
 + `GET /api/artists/:id` - retrieve a specific artist by ID
 
 ### `followed_artists`
