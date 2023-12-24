@@ -36,6 +36,6 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Logged in users can follow/ unfollow artists
   + The landing page features a collection of artists that leads to their show page.
 
-### 8. Like Songs 
+### 8. Like Songs/ Liked Songs Playlist 
   + Logged in users can like/ unlike songs
   + Songs liked will be added to the users liked songs playlist
