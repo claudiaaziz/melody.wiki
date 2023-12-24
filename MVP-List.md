@@ -1,6 +1,6 @@
 # MVP List
 
-Melody, a Spotify clone, is a music streaming platform that lets users listen to a vast library of songs. Users can explore, like songs, follow artists, and create personalized playlists.
+Melody, a Spotify clone, is a music streaming platform that lets users listen to a vast library of songs, create playlists, and enjoy a seamless music playback experience.
 
 ### 1. Hosting on Render (11/08/2023)
 
@@ -14,7 +14,7 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
 + Users can click on an album to explore and play its songs.
 
 ### 4. Setup Music (11/13, 3 days)
-  + Users can play, pause, restart song/ rewind to previous song, skip to next song in album/ playlist
+  + Users can play, pause, rewind to previous song/ skip to next song in album/ playlist
   + Users are able to adjust the volume via a slider
   + Users are able to jump to different parts of the song via a slider
   + Duration UI that indicates the song length/ how much time has been played.
