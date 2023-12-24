@@ -21,7 +21,7 @@ Melody, a Spotify clone, is a music streaming platform that lets users listen to
   + Repeat song button
   + Shuffle button
 
-### 7. Playlists (CRUD) (11/19, 3 days)
+### 5. Playlists (CRUD) (11/19, 3 days)
   + Logged-in users can create, update & delete personal playlists
   + Logged-in users can add/ remove songs from personal playlists
 
